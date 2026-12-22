@@ -1,0 +1,18 @@
+
+services:
+  my-app:
+    build: .
+    container_name: my-app-34
+    ports:
+      - "5173:80"
+
+
+
+
+
+
+
+
+
+
+      
