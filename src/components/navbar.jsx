@@ -10,7 +10,7 @@ const Navbar = () => {
             <div className='  container mx-auto flex justify-between items-center '>
                 <a
                     href='#' className='text-3xl text-white'>
-                    Abdullah a a
+                    Abdullah a a a
                     <span className='text-3xl font-bold text-purple'>Akhter</span>
                     <div className='w-4 h-4 rounded-full bg-purple'></div>
                 </a>
