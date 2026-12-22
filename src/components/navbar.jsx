@@ -24,7 +24,7 @@ const Navbar = () => {
                     </a>
                     <a href='/about' className='group text-white duration-300 hover:text-purple ' >
                         <span
-                        >About</span>
+                        >About me</span>
                         <div
                             className='h-0.5 bg-purple w-0 duration-300 group-hover:w-full'></div>
                     </a>
